@@ -3,7 +3,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:512DA8,100:00BCD4&height=220&section=header&text=Tasneem%20Hany&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20Engineer%20%7C%20AI%20Ambassador&descAlignY=55&descSize=20"/>
 
 <a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00BCD4&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+Engineer+%F0%9F%A4%96;Machine+Learning+%26+Deep+Learning+%F0%9F%A7%A0;Computer+Vision+%26+MLOps+%F0%9F%9A%80;Building+Intelligent+Solutions+%E2%9C%A8" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00BCD4&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+Engineer+%F0%9F%A4%96;Machine+Learning+%26+Deep+Learning+%F0%9F%A7%A0;Computer+Vision+%26+MLOps+%F0%9F%9A%80;Building+Intelligent+Solutions+%E2%9C%A8"/>
 </a>
 
 <br>
@@ -66,35 +66,39 @@ Hi! I'm **Tasneem Hany**, an Artificial Intelligence Engineer and AI Ambassador 
 
 ## 🚀 Featured Projects
 
+<div align="center">
+
 <table>
 <tr>
 <td width="50%">
 
-### 🐶 Pet Breed Classification
+<h3>🐶 Pet Breed Classification</h3>
 
-Deep Learning and MLOps project using ResNet18 to classify pet images into 37 breeds.
+End-to-end MLOps project using ResNet transfer learning to classify 37 cat and dog breeds.
 
-**Technologies:**
+**Tech Stack:**
 
-`PyTorch` `FastAPI` `MLflow` `DVC` `Docker` `BentoML`
+`PyTorch` `FastAPI` `MLflow` `DVC` `Docker`
 
-<a href="https://lnkd.in/eSAABFfz">
-View Project
+<a href="https://github.com/Tasneem-10/Pet_Breed_Classification">
+<img src="https://img.shields.io/badge/View_Project-512DA8?style=for-the-badge&logo=github"/>
 </a>
 
 </td>
 
 <td width="50%">
 
-### ❤️ Heart Disease Prediction
+<h3>🏐 Volleyball Activity Recognition</h3>
 
-An interactive ML application comparing multiple classification models for heart disease prediction.
+Computer Vision and Deep Learning project focused on recognizing group activities in volleyball matches.
 
-**Technologies:**
+**Tech Stack:**
 
-`Python` `Scikit-learn` `Streamlit`
+`Python` `Computer Vision` `Deep Learning`
 
-Repository coming soon.
+<a href="https://github.com/Tasneem-10/Volleyball-Group-Activity-Recognition">
+<img src="https://img.shields.io/badge/View_Project-512DA8?style=for-the-badge&logo=github"/>
+</a>
 
 </td>
 </tr>
@@ -102,35 +106,87 @@ Repository coming soon.
 <tr>
 <td width="50%">
 
-### 📊 HR Analytics
+<h3>💳 Credit Card Fraud Detection</h3>
 
-Exploratory Data Analysis for understanding job-change behavior using real-world dataset features.
+Machine Learning project for detecting fraudulent transactions using binary classification and ensemble learning.
 
-**Technologies:**
+**Tech Stack:**
 
-`Python` `Pandas` `Data Analysis` `Visualization`
+`Python` `Machine Learning` `Ensemble Learning`
 
-Repository coming soon.
+<a href="https://github.com/Tasneem-10/Credit-Card-Fraud-Detection">
+<img src="https://img.shields.io/badge/View_Project-512DA8?style=for-the-badge&logo=github"/>
+</a>
 
 </td>
 
 <td width="50%">
 
-### 🏥 Hospital Management System
+<h3>🚗 AI-Based Driver Safety System</h3>
 
-A desktop application for managing patients, doctors, appointments, and medical records.
+Real-time driver monitoring system detecting eye closure, yawning, head movements, and face visibility.
 
-**Technologies:**
+**Tech Stack:**
 
-`C#` `.NET 8` `SQL Server` `Entity Framework Core`
+`Python` `OpenCV` `MediaPipe` `Tkinter`
+
+<a href="https://github.com/Tasneem-10/Al-Based-Driver-Safety-System">
+<img src="https://img.shields.io/badge/View_Project-512DA8?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+<h3>🏥 Hospital Management System</h3>
+
+Desktop hospital management application for handling patients, doctors, appointments, medical records, and payments.
+
+**Tech Stack:**
+
+`C#` `.NET 8` `SQL Server` `EF Core`
 
 <a href="https://github.com/Tasneem-10/Hospital-Management-System">
-View Repository
+<img src="https://img.shields.io/badge/View_Project-512DA8?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
+
+<td width="50%">
+
+<h3>🧠 Iris Neural Network</h3>
+
+Interactive neural network application featuring forward propagation, backpropagation, regularization, and overfitting analysis.
+
+**Tech Stack:**
+
+`Python` `TensorFlow` `Streamlit`
+
+<a href="https://github.com/Tasneem-10/Iris-Neural-Network-Project">
+<img src="https://img.shields.io/badge/View_Project-512DA8?style=for-the-badge&logo=github"/>
 </a>
 
 </td>
 </tr>
 </table>
+
+</div>
+
+---
+
+## 📚 More Projects
+
+| Project | Category | Repository |
+|---|---|---|
+| ❤️ Heart Disease Prediction | Machine Learning | [View](https://github.com/Tasneem-10/heart-disease-app) |
+| 📊 HR Analytics | Data Science & EDA | [View](https://github.com/Tasneem-10/Exploratory-Data-Analysis-for-HR-Analytics-Job-Change-Dataset) |
+| 🚕 NYC Taxi Prediction | Regression | [View](https://github.com/Tasneem-10/NYC-Taxi-Trip-Duration) |
+| ✍️ Signature Forgery Detection | Deep Learning & CNN | [View](https://github.com/Tasneem-10/Signature-Forgery-Detection) |
+| 💳 NEXA Bank System | C++ Development | [View](https://github.com/Tasneem-10/NEXA-Bank) |
+| 🌊 Ocean Catch Adventure | Game Development | [View](https://github.com/Tasneem-10/ocean-catch-fishing-adventure) |
+| 🌐 Personal Portfolio | Web Development | [View](https://github.com/Tasneem-10/my-portfolio) |
 
 ---
 
@@ -144,18 +200,21 @@ View Repository
 | National Telecommunication Institute | Machine Learning Intern |
 | Ministry of Youth & Sports | Cybersecurity Intern |
 | AMGroup.org | ICAIL Program |
+| EITESAL NGO | AI for Business |
+| ITIDA | Freelance Skills Development Trainee |
 
 ---
 
 ## 🏅 Certifications & Achievements
 
-- International Certification for Artificial Intelligence License (ICAIL).
-- MLOps Practitioner Program.
-- Machine Learning Specialization.
-- Supervised Machine Learning: Regression and Classification.
-- Unsupervised Learning, Recommenders & Reinforcement Learning.
-- Getting Started with Deep Learning.
-- Code Generation and Optimization Using IBM Granite.
+- 🏆 International Certification for Artificial Intelligence License (ICAIL).
+- 🤖 MLOps Practitioner Program.
+- 🧠 Machine Learning Specialization.
+- 📊 Supervised Machine Learning: Regression and Classification.
+- 🔍 Unsupervised Learning, Recommenders & Reinforcement Learning.
+- ⚡ Getting Started with Deep Learning.
+- 💻 Code Generation and Optimization Using IBM Granite.
+- 🔐 Cybersecurity Fundamentals.
 
 ---
 
@@ -195,7 +254,7 @@ View Repository
 
 ---
 
-## 🌐 Let's Connect
+## 🌐 Let's Connect!
 
 <div align="center">
 
