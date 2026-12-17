@@ -241,6 +241,8 @@ Interactive neural network application featuring forward propagation, backpropag
 ### 🏅 Official GitHub Badges
 
 <!-- ACHIEVEMENTS:START -->
+<a href="https://github.com/Tasneem-10?achievement=pull-shark&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="85" alt="Achievement: Pull Shark"/></a>
+<a href="https://github.com/Tasneem-10?achievement=yolo&amp;tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="85" alt="Achievement: YOLO"/></a>
 <!-- ACHIEVEMENTS:END -->
 
 <br>
