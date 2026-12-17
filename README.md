@@ -238,7 +238,16 @@ Interactive neural network application featuring forward propagation, backpropag
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Tasneem-10&theme=algolia&no-frame=true&no-bg=true&column=6"/>
+### 🏅 Official GitHub Badges
+
+<!-- ACHIEVEMENTS:START -->
+<!-- ACHIEVEMENTS:END -->
+
+<br>
+
+### 🏆 GitHub Trophies
+
+<img src="https://trophy.ryglcloud.net/?username=Tasneem-10&theme=onedark&no-frame=true&column=6" alt="GitHub Trophies"/>
 
 </div>
 
@@ -248,7 +257,7 @@ Interactive neural network application featuring forward propagation, backpropag
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Tasneem-10&theme=tokyo-night&hide_border=true&area=true"/>
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Tasneem-10&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Graph"/>
 
 </div>
 
